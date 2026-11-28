@@ -1,0 +1,23 @@
+====================================================================
+   AI FACIAL RECOGNITION PATTERN & PERTURBATION TEXT REPORT
+====================================================================
+Clean Image Path          : C:\Users\Admin\Downloads\IMG_20261116_132434_1.jpg
+Protected Image Path      : C:\Users\Admin\Downloads\Untitled Design (1).png
+Detector Confidence       : Clean = 0.6479 | Protected = 0.7924
+
+--- 1. IDENTITY RECOGNITION METRICS (OpenCV SFace 128-D Space) ---
+Cosine Similarity Score   : 0.0558  (Match Threshold >= 0.3630)
+L2 Euclidean Distance     : 1.3742  (Match Threshold <= 1.1280)
+Feature Sign Flips        : 60 / 128 dimensions inverted (46.9%)
+Final AI Verdict          : PROTECTED / IDENTITY BYPASSED
+
+--- 2. PIXEL & IMPERCEPTIBILITY METRICS ---
+Mean Pixel Shift (0-255)  : 39.67
+Max L-inf Shift (0-255)   : 232.00
+PSNR (Visual Quality)     : 13.47 dB (>30 dB = imperceptible to human eye)
+
+--- 3. RAW AI EMBEDDING PATTERN VECTORS (First 16 of 128 Dimensions) ---
+Clean Face Vector     : +0.0841, -0.0371, -0.0217, -0.0346, +0.1012, +0.0371, -0.1016, -0.1277, -0.0338, +0.0544, +0.0008, +0.1707, +0.1895, +0.1228, +0.0025, +0.1192
+Protected Face Vector : +0.0035, -0.2373, -0.0626, -0.0742, +0.0314, -0.0623, -0.0047, +0.0695, +0.0396, -0.0478, +0.0638, -0.0302, +0.2117, +0.0553, +0.0438, -0.0084
+Delta (Shift) Vector  : -0.0806, -0.2002, -0.0409, -0.0397, -0.0699, -0.0994, +0.0969, +0.1973, +0.0734, -0.1022, +0.0630, -0.2009, +0.0222, -0.0675, +0.0414, -0.1276
+====================================================================
